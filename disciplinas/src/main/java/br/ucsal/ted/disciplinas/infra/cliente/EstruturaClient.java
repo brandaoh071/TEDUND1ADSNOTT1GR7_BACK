@@ -16,10 +16,7 @@ import java.util.Optional;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-/**
- * Adapter (porta de saída) para o MS Estrutura. No monólito era a interface EstruturaApi;
- * agora é uma chamada HTTP descoberta pelo Eureka (http://ms-estrutura).
- */
+
 @Component
 public class EstruturaClient {
 
