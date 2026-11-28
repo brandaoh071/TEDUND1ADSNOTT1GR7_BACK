@@ -9,12 +9,7 @@ import org.springframework.transaction.event.TransactionPhase;
 import org.springframework.transaction.event.TransactionalEventListener;
 import org.springframework.web.client.RestClient;
 
-/**
- * No monólito o módulo auditoria escutava o EventoAuditoria em memória.
- * Agora a auditoria é outro microsserviço: depois do commit, o evento é enviado por HTTP
- * para o MS Auditoria (POST /api/auditoria/eventos). Se o MS Auditoria estiver fora do ar,
- * só registramos um aviso no log: a operação do usuário NÃO é desfeita.
- */
+
 @Component
 public class EnviadorDeAuditoria {
 
