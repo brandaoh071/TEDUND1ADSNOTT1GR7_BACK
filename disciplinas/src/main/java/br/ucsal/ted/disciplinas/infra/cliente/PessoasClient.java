@@ -16,14 +16,7 @@ import java.util.Optional;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-/**
- * Adapter (porta de saída) para o MS Pessoas. No monólito era a interface PessoasApi.
- * Endpoints que o MS Pessoas precisa expor (liberados para qualquer usuário autenticado):
- *   GET /api/docentes/{id}/resumo
- *   GET /api/docentes/resumos?ids=1,2
- *   GET /api/docentes/por-usuario/{usuarioId}
- * Todos devolvem DocenteResumo { id, matricula, nomeCompleto, centroAcademicoId, ativo }.
- */
+
 @Component
 public class PessoasClient {
 
