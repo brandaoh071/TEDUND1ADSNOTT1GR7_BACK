@@ -1,4 +1,4 @@
-# Banco PRÓPRIO do MS Disciplinas (Database per Service). Sobe sozinho ao rodar ./mvnw spring-boot:run
+
 services:
   postgres-disciplinas:
     image: 'postgres:17-alpine'
