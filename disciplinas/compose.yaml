@@ -1,0 +1,16 @@
+# Banco PRÓPRIO do MS Disciplinas (Database per Service). Sobe sozinho ao rodar ./mvnw spring-boot:run
+services:
+  postgres-disciplinas:
+    image: 'postgres:17-alpine'
+    container_name: ted-postgres-disciplinas
+    environment:
+      - 'POSTGRES_DB=disciplinas_db'
+      - 'POSTGRES_USER=ted'
+      - 'POSTGRES_PASSWORD=ted'
+    ports:
+      - '5434:5432'
+    volumes:
+      - 'disciplinas-db-data:/var/lib/postgresql/data'
+
+volumes:
+  disciplinas-db-data:

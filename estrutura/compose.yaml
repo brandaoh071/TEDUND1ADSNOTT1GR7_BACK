@@ -1,0 +1,16 @@
+# Banco PRÓPRIO do MS Estrutura (Database per Service). Sobe sozinho ao rodar ./mvnw spring-boot:run
+services:
+  postgres-estrutura:
+    image: 'postgres:17-alpine'
+    container_name: ted-postgres-estrutura
+    environment:
+      - 'POSTGRES_DB=estrutura_db'
+      - 'POSTGRES_USER=ted'
+      - 'POSTGRES_PASSWORD=ted'
+    ports:
+      - '5433:5432'
+    volumes:
+      - 'estrutura-db-data:/var/lib/postgresql/data'
+
+volumes:
+  estrutura-db-data:
