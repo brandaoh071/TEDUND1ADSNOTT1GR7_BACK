@@ -14,10 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 import java.util.Set;
 
-/**
- * Consultas usadas pelos OUTROS microsserviços (Solicitações e Relatórios).
- * No monólito isso era a interface DisciplinasApi chamada em memória; agora é HTTP.
- */
+
 @RestController
 @Tag(name = "Disciplinas - consultas entre serviços")
 public class DisciplinaConsultaController {
