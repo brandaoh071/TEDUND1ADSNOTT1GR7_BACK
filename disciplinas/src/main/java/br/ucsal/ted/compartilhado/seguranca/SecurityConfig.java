@@ -19,11 +19,7 @@ import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;
 import java.nio.charset.StandardCharsets;
 
-/**
- * Este microsserviço NÃO emite token: ele só valida o JWT emitido pelo MS Identidade
- * (o Gateway repassa o header Authorization). Os perfis vêm da claim "perfis".
- * CORS fica no API Gateway, por isso está desligado aqui.
- */
+
 @Configuration
 @EnableMethodSecurity
 @EnableConfigurationProperties(JwtProperties.class)
