@@ -6,7 +6,7 @@ import org.springframework.security.oauth2.jwt.Jwt;
 
 import java.util.Optional;
 
-/** Devolve o JWT da requisição atual, para repassar nas chamadas a outros microsserviços. */
+
 public final class TokenAtual {
 
     private TokenAtual() {
