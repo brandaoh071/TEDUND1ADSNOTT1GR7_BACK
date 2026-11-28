@@ -8,13 +8,6 @@ import org.springframework.context.annotation.Primary;
 import org.springframework.http.HttpHeaders;
 import org.springframework.web.client.RestClient;
 
-/**
- * Dois RestClient.Builder:
- *  - o @Primary é comum (usado pelo próprio Spring/Eureka para falar com http://localhost:8761);
- *  - o @LoadBalanced resolve o nome registrado no Eureka, por exemplo http://ms-estrutura/api/cursos/1/resumo,
- *    e repassa automaticamente o JWT do usuário logado.
- * Para usar o balanceado, injete com a anotação @LoadBalanced no parâmetro.
- */
 @Configuration
 public class ClienteHttpConfig {
 
